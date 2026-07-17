@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>বাংলাদেশ ও বিশ্ব ভ্রমণ - ১০০টি টুরিস্ট প্লেস ৩ডি রিং</title>
+    <title>ভ্রমণ ডায়েরি</title>
     <link rel="stylesheet" href="style.css">
     <!-- FontAwesome Icons (সুবিধাগুলোর পাশে আইকন দেখানোর জন্য) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -31,9 +31,13 @@
 
                 <!-- বুকিং বাটন -->
                 <div class="nav-btn-container">
-                    <button class="btn-booking">
-                        <i class="fas fa-calendar-check"></i> বুক করুন
-                    </button>
+                    <a href="./logIn/auth.html" style="text-decoration: none !important;">
+                        <!-- এখানে button-এর ভেতরে style="border-bottom: none !important; text-decoration: none !important;" যোগ করা হয়েছে -->
+                        <button class="btn-booking"
+                            style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">
+                            <i class="fas fa-calendar-check"></i> বুক করুন
+                        </button>
+                    </a>
                 </div>
             </div>
         </nav>
@@ -108,7 +112,7 @@
                     <p class="pkg-validity">প্রতিজন / ২ দিন ১ রাত</p>
                 </div>
                 <ul class="pkg-features" id="detailBasicFeatures"></ul>
-                <button class="pkg-btn">বুক করুন</button>
+                <a href="./logIn/auth.html"><button class="pkg-btn">বুক করুন</button></a>
             </div>
 
             <!-- স্ট্যান্ডার্ড প্যাকেজ কার্ড -->
@@ -119,7 +123,7 @@
                     <p class="pkg-validity">প্রতিজন / ৩ দিন ২ রাত</p>
                 </div>
                 <ul class="pkg-features" id="detailStandardFeatures"></ul>
-                <button class="pkg-btn highlighted-btn">বুক করুন</button>
+                <a href="./logIn/auth.html"><button class="pkg-btn highlighted-btn">বুক করুন</button></a>
             </div>
 
             <!-- প্রিমিয়াম প্যাকেজ কার্ড -->
@@ -130,7 +134,7 @@
                     <p class="pkg-validity">প্রতিজন / ৪ দিন ৩ রাত</p>
                 </div>
                 <ul class="pkg-features" id="detailPremiumFeatures"></ul>
-                <button class="pkg-btn">বুক করুন</button>
+                <a href="/\./logIn/auth.html"><button class="pkg-btn">বুক করুন</button></a>
             </div>
         </div>
     </section>
@@ -141,11 +145,31 @@
     <section class="popular-places-section" id="popularPlacesSection">
         <div class="section-title">
             <h2>জনপ্রিয় স্থান সমূহ</h2>
-            <p>ভ্রমণপিপাসুদের পছন্দের তালিকায় থাকা সেরা কিছু দর্শনীয় স্থান</p>
+            <p>ভ্রমণপিপাসুদের পছন্দের তালিকায় থাকা সেরা কিছু দর্শনীয় স্থান</p>
         </div>
 
         <div class="places-grid">
-            <!-- কার্ড ১: সাজেক ভ্যালি -->
+
+            <!-- ১. কাশ্মীর ভ্যালি [রেটিং: ৫.০] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/kashmir/400/300" alt="Kashmir Valley">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৫.০</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>কাশ্মীর (ভূ-স্বর্গ)</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> জম্মু ও কাশ্মীর, ভারত</p>
+                    <p class="place-desc">পৃথিবীর বুকে এক অপরূপ স্বর্গখণ্ড। ডাল লেকের শিকারা রাইড আর বরফাবৃত গুলমার্গের
+                        প্রাকৃতিক সৌন্দর্য উপভোগ করুন.</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ২২,০০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ২. সাজেক ভ্যালি [রেটিং: ৪.৯] -->
             <div class="place-card">
                 <div class="place-img-container">
                     <img src="https://picsum.photos/seed/sajek/400/300" alt="Sajek Valley">
@@ -155,15 +179,73 @@
                     <h3>সাজেক ভ্যালি</h3>
                     <p class="place-loc"><i class="fas fa-map-marker-alt"></i> রাঙ্গামাটি, বাংলাদেশ</p>
                     <p class="place-desc">মেঘের দেশ সাজেক ভ্যালি। চারিদিকে সবুজ পাহাড় আর তুলোর মতো সাদা মেঘের ভেলা
-                        আপনার মন কেড়ে নেবে।</p>
+                        আপনার মন কেড়ে নেবে।</p>
                     <div class="place-footer">
                         <span class="place-price">শুরু ৩,৫০০ ৳ থেকে</span>
-                        <button class="place-btn">বিস্তারিত</button>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
                     </div>
                 </div>
             </div>
 
-            <!-- কার্ড ২: কক্সবাজার -->
+            <!-- ৩. সেন্ট মার্টিন [রেটিং: ৪.৯] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/stmartin/400/300" alt="St. Martin's Island">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৯</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>সেন্ট মার্টিন দ্বীপ</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> টেকনাফ, বাংলাদেশ</p>
+                    <p class="place-desc">বাংলাদেশের একমাত্র প্রবাল দ্বীপ। স্বচ্ছ নীল জলরাশি, নারিকেল কুঞ্জ ও সামুদ্রিক
+                        তাজা খাবারের এক স্বর্গরাজ্য।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৬,০০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ৪. নীলাচল ও নীলগিরি [রেটিং: ৪.৯] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/nilgiri/400/300" alt="Nilgiri">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৯</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>নীলগিরি ও নীলাচল</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> বান্দরবান, বাংলাদেশ</p>
+                    <p class="place-desc">মেঘ স্পর্শ করার এক রোমাঞ্চকর স্বপ্নিল অনুভূতি। पहाड़ের সর্বোচ্চ চূড়ায়
+                        দাঁড়িয়ে দিগন্ত বিস্তৃত রূপ দেখা।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৩,৮০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ৫. থাইল্যান্ড ফুকেট [রেটিং: ৪.৯] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/phuket/400/300" alt="Phuket Thailand">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৯</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>ফুকেট ও ফি ফি আইল্যান্ড</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> ফুকেট, থাইল্যান্ড</p>
+                    <p class="place-desc">ক্রিস্টালের মতো স্বচ্ছ টলটলে পানি এবং বিলাসবহুল আন্তর্জাতিক বিচ রিসোর্ট
+                        ভ্রমণের চমৎকার এক আধুনিক সুযোগ।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৩৫,০০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ৬. কক্সবাজার [রেটিং: ৪.৮] -->
             <div class="place-card">
                 <div class="place-img-container">
                     <img src="https://picsum.photos/seed/coxsbazar/400/300" alt="Cox's Bazar">
@@ -172,16 +254,74 @@
                 <div class="place-card-body">
                     <h3>কক্সবাজার সমুদ্র সৈকত</h3>
                     <p class="place-loc"><i class="fas fa-map-marker-alt"></i> কক্সবাজার, বাংলাদেশ</p>
-                    <p class="place-desc">বিশ্বের দীর্ঘতম বালুকাময় প্রাকৃতিক সমুদ্র সৈকত। নীল জলরাশি আর ঢেউয়ের গর্জন
+                    <p class="place-desc">বিশ্বের দীর্ঘতম বালুকাময় প্রাকৃতিক সমুদ্র সৈকত। নীল জলরাশি আর ঢেউয়ের গর্জন
                         উপভোগ করার সেরা স্থান।</p>
                     <div class="place-footer">
                         <span class="place-price">শুরু ৪,০০০ ৳ থেকে</span>
-                        <button class="place-btn">বিস্তারিত</button>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
                     </div>
                 </div>
             </div>
 
-            <!-- কার্ড ৩: সুন্দরবন -->
+            <!-- ৭. রাঙ্গামাটি কাপ্তাই লেক [রেটিং: ৪.৮] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/kaptai/400/300" alt="Kaptai Lake">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৮</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>কাপ্তাই লেক ও ঝুলন্ত ব্রিজ</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> রাঙ্গামাটি, বাংলাদেশ</p>
+                    <p class="place-desc">পাহাড় ঘেরা কৃত্রিম হ্রদের শান্ত পানিতে বোট রাইডিং আর ঝুলন্ত ব্রিজের মনমুগ্ধকর
+                        মনোরম প্রাকৃতিক দৃশ্য।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৩,২০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ৮. সাজেক-বান্দরবান মেগা ট্যুর [রেটিং: ৪.৮] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/megatour/400/300" alt="Hilltracts Tour">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৮</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>তিন পার্বত্য জেলা ভ্রমণ</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> রাঙ্গামাটি-বান্দরবান-খাগড়াছড়ি</p>
+                    <p class="place-desc">পাহাড়প্রেমীদের জন্য দুর্দান্ত অ্যাডভেঞ্চার। আদিবাসী পাড়া, ঝর্ণা ও সবুজ
+                        আঁকাবাঁকা পাহাড়ি পাহাড়ি দীর্ঘ পথ ট্রেইল ভ্রমণ।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৮,৫০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ৯. বালি দ্বীপ [রেটিং: ৪.৮] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/bali/400/300" alt="Bali Indonesia">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৮</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>বালি (দেবতার দ্বীপ)</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> বালি, ইন্দোনেশিয়া</p>
+                    <p class="place-desc">অপূর্ব সুন্দর ঐতিহ্যবাহী মন্দির, ধানক্ষেতের সবুজাভ ধাপ আর চমৎকার সমুদ্র সৈকতে
+                        সার্ফিং করার আনন্দদায়ক অভিজ্ঞতা।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৩৮,০০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ১০. সুন্দরবন [রেটিং: ৪.৭] -->
             <div class="place-card">
                 <div class="place-img-container">
                     <img src="https://picsum.photos/seed/sundarbans/400/300" alt="Sundarbans">
@@ -190,34 +330,135 @@
                 <div class="place-card-body">
                     <h3>সুন্দরবন</h3>
                     <p class="place-loc"><i class="fas fa-map-marker-alt"></i> খুলনা, বাংলাদেশ</p>
-                    <p class="place-desc">বিশ্বের বৃহত্তম ম্যানগ্রোভ বন এবং রয়েল বেঙ্গল টাইগারের আবাসভূমি। রোমাঞ্চকর
-                        বন্যপ্রাণী ও নদী ভ্রমণের অভিজ্ঞতা।</p>
+                    <p class="place-desc">বিশ্বের বৃহত্তম ম্যানগ্রোভ বন এবং রয়েল বেঙ্গল টাইগারের আবাসभूमि। রোমাঞ্চকর
+                        বন্যপ্রাণী ও নদী ভ্রমণ।</p>
                     <div class="place-footer">
                         <span class="place-price">শুরু ৫,৫০০ ৳ থেকে</span>
-                        <button class="place-btn">বিস্তারিত</button>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
                     </div>
                 </div>
             </div>
+
+            <!-- ১১. টাঙ্গুয়ার হাওর [রেটিং: ৪.৭] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/tanguar/400/300" alt="Tanguar Haor">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৭</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>টাঙ্গুয়ার হাওর</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> সুনামগঞ্জ, বাংলাদেশ</p>
+                    <p class="place-desc">নীল পানির বিশাল রাজ্য। হাউসবোটে রাত কাটানো এবং ওয়াচ টাওয়ার থেকে পাখির চোখের
+                        অসাধারণ ভিউ নেওয়ার ট্যুর।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৪,৫০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ১২. দার্জিলিং [রেটিং: ৪.৭] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/darjeeling/400/300" alt="Darjeeling">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৭</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>দার্জিলিং (পাহাড়ের রানি)</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> পশ্চিমবঙ্গ, ভারত</p>
+                    <p class="place-desc">কাঞ্চনজঙ্ঘার পর্বতমালা, ঐতিহ্যবাহী টয় ট্রেন যাত্রা আর বিখ্যাত চা বাগানের
+                        স্নিগ্ধ কুয়াশামাখা অপূর্ব এক অনুভূতি।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ১২,৫ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ১৩. নেপাল পোখরা [রেটিং: ৪.৭] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/pokhara/400/300" alt="Pokhara Nepal">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৭</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>কাঠমান্ডু ও পোখরা ভিউ</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> পোখরা ভ্যালি, নেপাল</p>
+                    <p class="place-desc">হিমালয়ের কোল ঘেঁষে গড়ে ওঠা অপরূপ নেপাল। পোখরার লেকে বোটিং আর প্যারাগ্লাইডিং
+                        করার অসীম আনন্দদায়ক রোমাঞ্চকর ট্রিপ।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ২৮,০০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ১৪. শ্রীমঙ্গল [রেটিং: ৪.৬] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/sreemangal/400/300" alt="Sreemangal">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৬</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>শ্রীমঙ্গল (চায়ের রাজধানী)</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> মৌলভীবাজার, বাংলাদেশ</p>
+                    <p class="place-desc">সবুজ চায়ের বাগানের মাঝে হারিয়ে যাওয়ার অপূর্ব সুযোগ। লাউয়াছড়া জাতীয়
+                        উদ্যান ও লেক ভ্রমণের অনন্য অভিজ্ঞতা।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৩,০০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ১৫. জাফলং [রেটিং: ৪.৬] -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/jaflong/400/300" alt="Jaflong">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৬</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>জাফলং ও ডাউকি নদী</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> সিলেট, বাংলাদেশ</p>
+                    <p class="place-desc">খাসিয়া পাহাড়ের পাদদেশে পিয়াইন নদীর তীরে পাথরের স্তূপ আর ওপারের ঝুলন্ত
+                        চমৎকার ব্রিজ দেখতে দারুণ ভিড় জমে।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ২,৮০০ ৳ থেকে</span>
+                        <a href="./logIn/auth.html" style="text-decoration: none !important;"><button class="place-btn"
+                                style="border-bottom: none !important; text-decoration: none !important; box-shadow: none !important;">বিস্তারিত</button></a>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </section>
     <!-- ================= জনপ্রিয় স্থান সমূহ সেকশন শেষ ================= -->
     <!-- জনপ্রিয় স্থান সমূহ শেষ -->
 
- 
+
     <!-- আমাদের সম্পর্কে শুরু  -->
-     <!-- ================= আমাদের সম্পর্কে সেকশন শুরু ================= -->
+    <!-- ================= আমাদের সম্পর্কে সেকশন শুরু ================= -->
     <section class="about-us-section" id="aboutSection">
         <div class="about-container">
             <div class="about-content">
                 <span class="about-badge">আমাদের গল্প</span>
                 <h2>ভ্রমণ ডায়েরি - আপনার স্বপ্নের সফরসঙ্গী</h2>
                 <p class="about-text">
-                    আমরা বিশ্বাস করি ভ্রমণ কেবল এক জায়গা থেকে অন্য জায়গায় যাওয়া নয়, ভ্রমণ হলো নতুন অভিজ্ঞতা অর্জন এবং আজীবন মনে রাখার মতো স্মৃতি তৈরি করা। "ভ্রমণ ডায়েরি"-র যাত্রা শুরু হয়েছিল প্রতিটি মানুষের কাছে ভ্রমণকে সহজ, নিরাপদ এবং আকর্ষণীয় করে তোলার লক্ষ্য নিয়ে। 
+                    আমরা বিশ্বাস করি ভ্রমণ কেবল এক জায়গা থেকে অন্য জায়গায় যাওয়া নয়, ভ্রমণ হলো নতুন অভিজ্ঞতা অর্জন এবং
+                    আজীবন মনে রাখার মতো স্মৃতি তৈরি করা। "ভ্রমণ ডায়েরি"-র যাত্রা শুরু হয়েছিল প্রতিটি মানুষের কাছে
+                    ভ্রমণকে সহজ, নিরাপদ এবং আকর্ষণীয় করে তোলার লক্ষ্য নিয়ে।
                 </p>
                 <p class="about-text">
-                    বিগত কয়েক বছর ধরে আমরা সফলভাবে হাজারো ভ্রমণপিপাসুকে দেশ ও বিদেশের সেরা স্থানগুলোতে ভ্রমণের অভিজ্ঞতা দিয়ে আসছি। আমাদের অভিজ্ঞ গাইড, প্রিমিয়াম সাপোর্ট এবং সাশ্রয়ী প্যাকেজ আপনার প্রতিটি ট্যুরকে করবে নির্ঝঞ্জাট ও আনন্দময়।
+                    বিগত কয়েক বছর ধরে আমরা সফলভাবে হাজারো ভ্রমণপিপাসুকে দেশ ও বিদেশের সেরা স্থানগুলোতে ভ্রমণের অভিজ্ঞতা
+                    দিয়ে আসছি। আমাদের অভিজ্ঞ গাইড, প্রিমিয়াম সাপোর্ট এবং সাশ্রয়ী প্যাকেজ আপনার প্রতিটি ট্যুরকে করবে
+                    নির্ঝঞ্জাট ও আনন্দময়।
                 </p>
-                
+
                 <!-- ছোট ছোট অর্জনের পরিসংখ্যান -->
                 <div class="about-stats">
                     <div class="stat-item">
@@ -234,7 +475,7 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="about-features">
                 <div class="feature-box">
                     <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
@@ -265,7 +506,7 @@
 
 
     <!-- ফুটার সেকশন শুরু -->
-     <!-- ================= ফুটার সেকশন শুরু ================= -->
+    <!-- ================= ফুটার সেকশন শুরু ================= -->
     <footer class="main-footer" id="footerSection">
         <div class="footer-container">
             <!-- ১ম কলাম: লোগো ও ব্র্যান্ড মেসেজ -->
@@ -321,6 +562,9 @@
     </footer>
     <!-- ================= ফুটার সেকশন শেষ ================= -->
     <!-- ফুটার সেকশন শেষ -->
+
+
+
 
     <script src="script.js"></script>
 </body>

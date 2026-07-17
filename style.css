@@ -7,34 +7,40 @@
 
 :root {
     --bg-dark: #05020c;
-    --primary: #10b981; /* বাংলাদেশ গ্রিন */
-    --accent: #f59e0b;  /* গোল্ডেন সান */
+    --primary: #10b981;
+    /* বাংলাদেশ গ্রিন */
+    --accent: #f59e0b;
+    /* গোল্ডেন সান */
     --text: #f3f4f6;
-    --radius: 1600px;   /* ১০০টি ছবির জন্য রিং-এর ব্যাসার্ধ */
+    --radius: 1600px;
+    /* ১০০টি ছবির জন্য রিং-এর ব্যাসার্ধ */
 }
 
 
 /* বডি স্ক্রোলিং সচল রাখুন কিন্তু ডানে-বামে অতিরিক্ত অংশ লুকান */
 
- body {
+body {
     overflow-x: hidden;
     overflow-y: auto;
     margin: 0;
     padding: 0;
     /* গভীর মহাজাগতিক নীল ও পার্পল গ্রাডিয়েন্ট */
     background: radial-gradient(circle at 50% 50%, #120a2b 0%, #06030f 100%);
-    font-family: 'SolaimanLipi', Arial, sans-serif; /* আপনার ফন্ট */
+    font-family: 'SolaimanLipi', Arial, sans-serif;
+    /* আপনার ফন্ট */
 }
 
 /* গ্যালারি কন্টেইনারের হাইট লক না রেখে মিনিমাম ১০০vh করে দিন */
 .gallery-container {
     position: relative;
     width: 100%;
-    min-height: 100vh; /* স্ক্রিন সাইজের সমান জায়গা নিবে */
+    min-height: 100vh;
+    /* স্ক্রিন সাইজের সমান জায়গা নিবে */
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding-bottom: 50px; /* নিচ থেকে সামান্য গ্যাপ */
+    padding-bottom: 50px;
+    /* নিচ থেকে সামান্য গ্যাপ */
 }
 
 
@@ -99,7 +105,8 @@
     padding: 6px 0;
 }
 
-.nav-menu a:hover, .nav-menu a.active {
+.nav-menu a:hover,
+.nav-menu a.active {
     color: var(--primary);
 }
 
@@ -115,7 +122,8 @@
     transition: width 0.3s ease;
 }
 
-.nav-menu a:hover::after, .nav-menu a.active::after {
+.nav-menu a:hover::after,
+.nav-menu a.active::after {
     width: 100%;
 }
 
@@ -134,6 +142,24 @@
     gap: 8px;
     transition: all 0.3s ease;
     box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+/* বাটনের ভেতরের যেকোনো ধরনের আন্ডারলাইন, বর্ডার বা শ্যাডো বন্ধ করা */
+.btn-booking,
+.nav-btn-container a,
+.nav-btn-container button {
+    text-decoration: none !important;
+    border-bottom: none !important;
+    /* যদি বর্ডার দিয়ে করা থাকে */
+    box-shadow: none !important;
+    /* যদি শ্যাডো দিয়ে করা থাকে */
+}
+
+/* হোভার করলেও যাতে কোনো আন্ডারলাইন না আসে */
+.nav-btn-container a:hover,
+.btn-booking:hover {
+    text-decoration: none !important;
+    border-bottom: none !important;
 }
 
 .btn-booking:hover {
@@ -158,7 +184,8 @@
     align-items: center;
     justify-content: center;
     margin-top: 50px;
-    margin-bottom: 80px; /* রিংয়ের ঠিক নিচেই কার্ডের জন্য ৮০ পিক্সেল গ্যাপ */
+    margin-bottom: 80px;
+    /* রিংয়ের ঠিক নিচেই কার্ডের জন্য ৮০ পিক্সেল গ্যাপ */
     position: relative;
     z-index: 1;
 }
@@ -184,10 +211,12 @@
         transform: translate(-50%, -50%) scale(1) rotate(0deg);
         background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(139, 92, 246, 0.15) 50%, transparent 70%);
     }
+
     50% {
         transform: translate(-45%, -55%) scale(1.2) rotate(180deg);
         background: radial-gradient(circle, rgba(236, 72, 153, 0.15) 0%, rgba(59, 130, 246, 0.15) 50%, transparent 70%);
     }
+
     100% {
         transform: translate(-55%, -45%) scale(0.9) rotate(360deg);
         background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, rgba(139, 92, 246, 0.12) 50%, transparent 70%);
@@ -196,18 +225,21 @@
 
 /* গ্যালারি কন্টেইনার আপডেট */
 .gallery-container {
-    position: relative; /* এটি ডিটেইলস কার্ডকে নিজের ভেতরে আটকে রাখবে */
+    position: relative;
+    /* এটি ডিটেইলস কার্ডকে নিজের ভেতরে আটকে রাখবে */
     width: 100%;
-    min-height: 110vh; /* স্ক্রিনের চেয়ে একটু বেশি জায়গা দেওয়া হলো */
+    min-height: 110vh;
+    /* স্ক্রিনের চেয়ে একটু বেশি জায়গা দেওয়া হলো */
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-bottom: 120px; /* রিং ও নিচের সেকশনের মাঝে ১২০ পিক্সেল চমৎকার গ্যাপ */
+    padding-bottom: 120px;
+    /* রিং ও নিচের সেকশনের মাঝে ১২০ পিক্সেল চমৎকার গ্যাপ */
     box-sizing: border-box;
 }
 
-header { 
-    text-align: center; 
+header {
+    text-align: center;
 }
 
 h1 {
@@ -218,10 +250,10 @@ h1 {
     -webkit-text-fill-color: transparent;
 }
 
-.subtitle { 
-    color: #9ca3af; 
-    font-size: 0.95rem; 
-    margin-top: 5px; 
+.subtitle {
+    color: #9ca3af;
+    font-size: 0.95rem;
+    margin-top: 5px;
 }
 
 /* ৩ডি সিন */
@@ -242,7 +274,7 @@ h1 {
     height: 200%;
     top: -50%;
     left: -50%;
-    background-image: 
+    background-image:
         linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
         linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
     background-size: 50px 50px;
@@ -258,7 +290,7 @@ h1 {
     width: 110px;
     height: 160px;
     transform-style: preserve-3d;
-    transform: translateZ(-1300px) rotateX(-10deg) rotateY(0deg); 
+    transform: translateZ(-1300px) rotateX(-10deg) rotateY(0deg);
     transition: transform 0.4s cubic-bezier(0.1, 0.8, 0.2, 1);
 }
 
@@ -275,7 +307,7 @@ h1 {
     cursor: pointer;
     transition: transform 0.4s ease, border-color 0.3s, box-shadow 0.3s;
     backface-visibility: hidden;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
 }
 
 .img-item img {
@@ -284,7 +316,8 @@ h1 {
     object-fit: cover;
 }
 
-.img-item:hover, .img-item.active {
+.img-item:hover,
+.img-item.active {
     border-color: var(--accent);
     box-shadow: 0 0 25px rgba(245, 158, 11, 0.6);
 }
@@ -302,7 +335,7 @@ h1 {
     border-radius: 16px;
     padding: 20px;
     backdrop-filter: blur(15px);
-    box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
     opacity: 0;
     pointer-events: none;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.2);
@@ -335,10 +368,10 @@ h1 {
     justify-content: center;
 }
 
-.card-info h2 { 
-    color: #fff; 
-    margin-bottom: 8px; 
-    font-size: 1.5rem; 
+.card-info h2 {
+    color: #fff;
+    margin-bottom: 8px;
+    font-size: 1.5rem;
 }
 
 .price-tag {
@@ -348,10 +381,10 @@ h1 {
     font-size: 1.1rem;
 }
 
-.card-info h3 { 
-    font-size: 0.95rem; 
-    color: #9ca3af; 
-    margin-bottom: 6px; 
+.card-info h3 {
+    font-size: 0.95rem;
+    color: #9ca3af;
+    margin-bottom: 6px;
 }
 
 .card-info ul {
@@ -376,7 +409,8 @@ h1 {
 
 /* পেকেজ শেকশন শুরু  */
 /* পেজের স্ক্রোলিং সচল করার জন্য */
-html, body {
+html,
+body {
     scroll-behavior: smooth;
     overflow-y: auto;
 }
@@ -388,6 +422,7 @@ html, body {
     justify-content: space-between;
     margin-top: 8px;
 }
+
 .package-opt {
     flex: 1;
     background: rgba(16, 185, 129, 0.1);
@@ -398,11 +433,13 @@ html, body {
     cursor: pointer;
     transition: all 0.3s ease;
 }
+
 .package-opt:hover {
     background: var(--primary);
     border-color: var(--primary);
     transform: translateY(-3px);
 }
+
 .package-opt .opt-title {
     font-size: 0.9rem;
     font-weight: 700;
@@ -414,7 +451,8 @@ html, body {
 .packages-details-section {
     position: relative;
     z-index: 15;
-    margin-top: 150px; /* রিং সেকশন শেষ হওয়ার পর অতিরিক্ত ১৫০ পিক্সেল গ্যাপ */
+    margin-top: 150px;
+    /* রিং সেকশন শেষ হওয়ার পর অতিরিক্ত ১৫০ পিক্সেল গ্যাপ */
     min-height: 100vh;
     padding: 100px 24px;
     background: #090514;
@@ -424,10 +462,12 @@ html, body {
     align-items: center;
     justify-content: center;
 }
+
 .section-title {
     text-align: center;
     margin-bottom: 50px;
 }
+
 .section-title h2 {
     font-size: 2.2rem;
     color: #fff;
@@ -436,10 +476,12 @@ html, body {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
+
 .section-title p {
     color: #9ca3af;
     font-size: 1.1rem;
 }
+
 .packages-grid {
     display: flex;
     gap: 30px;
@@ -448,6 +490,7 @@ html, body {
     justify-content: center;
     flex-wrap: wrap;
 }
+
 .pkg-detail-card {
     background: rgba(255, 255, 255, 0.02);
     border: 1px solid rgba(16, 185, 129, 0.15);
@@ -462,14 +505,17 @@ html, body {
     transition: all 0.4s ease;
     backdrop-filter: blur(10px);
 }
+
 .pkg-detail-card:hover {
     transform: translateY(-10px);
     border-color: var(--primary);
 }
+
 .pkg-detail-card.highlighted {
     border-color: var(--accent);
     background: rgba(245, 158, 11, 0.03);
 }
+
 .pkg-badge {
     position: absolute;
     top: -15px;
@@ -482,36 +528,44 @@ html, body {
     font-size: 0.85rem;
     font-weight: bold;
 }
+
 .pkg-detail-card.highlighted .pkg-badge {
     background: var(--accent);
 }
+
 .pkg-header {
     text-align: center;
     margin-bottom: 30px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     padding-bottom: 25px;
 }
+
 .pkg-price {
     font-size: 2.5rem;
     font-weight: 800;
     color: #fff;
 }
+
 .currency {
     font-size: 1.5rem;
     color: var(--primary);
 }
+
 .pkg-detail-card.highlighted .currency {
     color: var(--accent);
 }
+
 .pkg-validity {
     color: #9ca3af;
     font-size: 0.9rem;
 }
+
 .pkg-features {
     list-style: none;
     margin-bottom: 35px;
     flex-grow: 1;
 }
+
 .pkg-features li {
     color: #d1d5db;
     font-size: 0.95rem;
@@ -520,14 +574,17 @@ html, body {
     align-items: center;
     gap: 10px;
 }
+
 .pkg-features li::before {
     content: "✓";
     color: var(--primary);
     font-weight: bold;
 }
+
 .pkg-detail-card.highlighted .pkg-features li::before {
     color: var(--accent);
 }
+
 .pkg-btn {
     width: 100%;
     padding: 12px;
@@ -539,13 +596,16 @@ html, body {
     cursor: pointer;
     transition: all 0.3s ease;
 }
+
 .pkg-btn:hover {
     background: var(--primary);
 }
+
 .pkg-btn.highlighted-btn {
     border-color: var(--accent);
     background: var(--accent);
 }
+
 .pkg-btn.highlighted-btn:hover {
     background: #d97706;
 }
@@ -561,7 +621,8 @@ html, body {
     position: relative;
     z-index: 15;
     padding: 100px 24px;
-    background: #05020c; /* থিম ডার্ক ব্যাকগ্রাউন্ড */
+    background: #05020c;
+    /* থিম ডার্ক ব্যাকগ্রাউন্ড */
     border-top: 1px solid rgba(255, 255, 255, 0.05);
     display: flex;
     flex-direction: column;
@@ -836,7 +897,8 @@ html, body {
 .main-footer {
     position: relative;
     z-index: 15;
-    background: #030107; /* বডির চেয়ে আরও গাঢ় ডার্ক ব্যাকগ্রাউন্ড */
+    background: #030107;
+    /* বডির চেয়ে আরও গাঢ় ডার্ক ব্যাকগ্রাউন্ড */
     color: #9ca3af;
     padding: 80px 24px 0 24px;
     border-top: 1px solid rgba(255, 255, 255, 0.05);
@@ -994,65 +1056,70 @@ html, body {
 
 /* ফুটার সেকশন শেষ */
 
+
+
 /* মোবাইল রেসপনসিভ মিডিয়া কোয়েরি */
-
-
-
 /* navber start */
-/* মোবাইল স্ক্রিনের জন্য রেসপনসিভ অ্যাডজাস্টমেন্ট */
 @media (max-width: 768px) {
     .nav-menu {
-        display: none; /* মোবাইলে শুধু লোগো ও বুকিং বাটন দেখাবে */
+        display: none;
+        /* মোবাইলে শুধু লোগো ও বুকিং বাটন দেখাবে */
     }
+
     .nav-container {
         padding: 10px 16px;
     }
+
     .nav-logo {
         font-size: 1.2rem;
     }
+
     .btn-booking {
         padding: 8px 16px;
         font-size: 0.85rem;
     }
+
     .gallery-container {
         padding-top: 90px !important;
     }
 }
+
 /* navber end */
 
 @media (max-width: 768px) {
     :root {
-        --radius: 700px; /* মোবাইলে রিং সাইজ কিছুটা ছোট করা হয়েছে */
+        --radius: 700px;
+        /* মোবাইলে রিং সাইজ কিছুটা ছোট করা হয়েছে */
     }
-    
-    .scene { 
-        height: 50vh; 
+
+    .scene {
+        height: 50vh;
     }
-    
-    .ring { 
-        width: 80px; 
-        height: 120px; 
-        transform: translateZ(-800px) rotateX(-10deg) rotateY(0deg); 
+
+    .ring {
+        width: 80px;
+        height: 120px;
+        transform: translateZ(-800px) rotateX(-10deg) rotateY(0deg);
     }
-    
-    .img-item { 
-        width: 80px; 
-        height: 120px; 
+
+    .img-item {
+        width: 80px;
+        height: 120px;
     }
-    
-    .card-content { 
-        flex-direction: column; 
-        align-items: center; 
-        text-align: center; 
+
+    .card-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
     }
-    
-    .detail-card img { 
-        width: 100%; 
-        height: 140px; 
+
+    .detail-card img {
+        width: 100%;
+        height: 140px;
     }
-    
-    .card-info ul li { 
-        justify-content: center; 
+
+    .card-info ul li {
+        justify-content: center;
     }
 }
 
@@ -1063,6 +1130,7 @@ html, body {
         flex-direction: column;
         gap: 6px;
     }
+
     .package-opt {
         flex-direction: row;
         justify-content: space-between;
@@ -1070,6 +1138,7 @@ html, body {
         padding: 8px 12px;
     }
 }
+
 /* পেকেজ সেকশন শেষ */
 
 
@@ -1079,6 +1148,7 @@ html, body {
         padding: 60px 16px;
     }
 }
+
 /* জনপ্রিয় স্খান সমূহ শেষ */
 
 
@@ -1088,10 +1158,12 @@ html, body {
         grid-template-columns: 1fr;
         gap: 50px;
     }
+
     .about-content h2 {
         font-size: 2rem;
     }
 }
+
 /* আমাদের সম্পর্কে শেষ */
 
 /* ফুটার সেকশন শুরু */
@@ -1101,6 +1173,7 @@ html, body {
         grid-template-columns: 1fr 1fr;
         gap: 40px;
     }
+
     .branding-col {
         grid-column: span 2;
     }
@@ -1110,8 +1183,10 @@ html, body {
     .footer-container {
         grid-template-columns: 1fr;
     }
+
     .branding-col {
         grid-column: span 1;
     }
 }
+
 /* ফুটার সেকশন শেষ */

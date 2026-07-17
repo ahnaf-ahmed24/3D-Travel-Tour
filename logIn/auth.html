@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ভ্রমণ ডায়েরি - লগইন ও রেজিস্ট্রেশন</title>
+    <!-- ফন্টঅসাম আইকন লাইব্রেরি -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- কাস্টম সিএসএস লিঙ্ক -->
+    <link rel="stylesheet" href="auth-style.css">
+</head>
+<body>
+
+    <!-- মহাজাগতিক ব্যাকগ্রাউন্ড গ্লো এবং নেবুলা ইফেক্ট -->
+    <div class="cosmic-bg">
+        <div class="nebula-glow"></div>
+        <div class="star-field"></div>
+    </div>
+
+    <div class="auth-wrapper">
+        <!-- হোম পেজে ফিরে যাওয়ার বাটন -->
+        <a href="../index.html" class="back-btn">
+            <i class="fas fa-arrow-left"></i> হোম পেজে ফিরুন
+        </a>
+
+        <!-- মেইন কার্ড কন্টেইনার -->
+        <div class="auth-card">
+            <!-- লগইন ফর্ম সাইড -->
+            <div class="form-box login-box active" id="loginBox">
+                <div class="brand-header">
+                    <i class="fas fa-paper-plane logo-icon"></i>
+                    <h2>স্বাগতম! লগইন করুন</h2>
+                    <p>আপনার ভ্রমণ ডায়েরি অ্যাকাউন্টে প্রবেশ করুন</p>
+                </div>
+
+                <form onsubmit="event.preventDefault(); alert('সফলভাবে লগইন হয়েছে!');">
+                    <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="ইমেইল ঠিকানা" required>
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="পাসওয়ার্ড" required>
+                    </div>
+                    <button type="submit" class="submit-btn">প্রবেশ করুন</button>
+                </form>
+
+                <p class="toggle-text">
+                    নতুন অ্যাকাউন্ট প্রয়োজন? <span id="switch-to-register">রেজিস্ট্রেশন করুন</span>
+                </p>
+            </div>
+
+            <!-- রেজিস্ট্রেশন ফর্ম সাইড -->
+            <div class="form-box register-box" id="registerBox">
+                <div class="brand-header">
+                    <i class="fas fa-user-plus logo-icon"></i>
+                    <h2>নতুন অ্যাকাউন্ট তৈরি করুন</h2>
+                    <p>আমাদের সাথে আপনার স্বপ্নের ভ্রমণ শুরু করুন</p>
+                </div>
+
+                <form onsubmit="event.preventDefault(); alert('রেজিস্ট্রেশন সফল হয়েছে!');">
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="আপনার সম্পূর্ণ নাম" required>
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="ইমেইল ঠিকানা" required>
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="পাসওয়ার্ড" required>
+                    </div>
+                    <button type="submit" class="submit-btn">নিবন্ধন করুন</button>
+                </form>
+
+                <p class="toggle-text">
+                    ইতিমধ্যেই অ্যাকাউন্ট আছে? <span id="switch-to-login">লগইন করুন</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- কাস্টম জাভাস্ক্রিপ্ট লিঙ্ক -->
+    <script src="auth-script.js"></script>
+</body>
+</html>
