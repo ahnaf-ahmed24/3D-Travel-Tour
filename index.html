@@ -29,6 +29,16 @@
                     <li><a href="#aboutSection" id="navAbout">আমাদের সম্পর্কে</a></li>
                 </ul>
 
+                <!-- নেভবার সার্চ কন্টেইনার -->
+                <div class="nav-search-container" style="position: relative;">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="navbarSearchInput" placeholder="পছন্দের স্থান বা জেলা খুঁজুন..."
+                        autocomplete="off">
+
+                    <!-- সাজেশন ড্রপডাউন বক্স -->
+                    <div id="searchSuggestions" class="search-suggestions-box" style="display: none;"></div>
+                </div>
+
                 <!-- বুকিং বাটন -->
                 <div class="nav-btn-container">
                     <a href="./logIn/auth.html" style="text-decoration: none !important;">
@@ -565,7 +575,7 @@
 
 
 
-
+    <script src="search.js"></script>
     <script src="script.js"></script>
 </body>
 

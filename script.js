@@ -1,3 +1,4 @@
+
 // ১. ১০০টি টুরিস্ট প্লেসের ডেটা অটো-জেনারেট করার ফাংশন
 const tourData = [];
 const placesInBangladesh = [
@@ -279,9 +280,3 @@ document.getElementById('navAbout').addEventListener('click', function(e) {
         targetSection.scrollIntoView({ behavior: 'smooth' });
     }
 });
-
-
-
-
-
-

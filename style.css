@@ -127,6 +127,129 @@ body {
     width: 100%;
 }
 
+/* নেভবারের মূল কন্টেইনার */
+.navbar {
+    width: 100%;
+    padding: 15px 5%; /* দুই পাশে ৫% জায়গা রাখা হলো */
+    box-sizing: border-box; /* যাতে প্যাডিং উইডথের সাথে যোগ না হয় */
+    background-color: #0d0d1a; /* আপনার থিমের সাথে মিল রেখে ব্যাকগ্রাউন্ড */
+}
+
+/* নেভ কন্টেইনার (সব এলিমেন্টগুলো ধরে রাখে) */
+.nav-container {
+    display: flex;
+    justify-content: space-between; /* লোগো বামে, বাকি সব ডানে সরিয়ে দেবে */
+    align-items: center;
+    width: 100%;
+    max-width: 1400px; /* খুব বড় স্ক্রিনে যাতে একদম ছড়িয়ে না যায় */
+    margin: 0 auto;
+}
+
+/* মেনু আইটেমগুলো */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 40px; /* আইটেমগুলোর মাঝের গ্যাপ */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* সার্চ বার ও বাটন সেকশনকে একসাথে রাখার জন্য */
+.nav-search-container, .nav-btn-container {
+    margin-left: 10px;
+}
+
+/* সার্চ বারের উইডথ নিয়ন্ত্রণ */
+.nav-search-container {
+    flex: 1; /* সার্চ বারটি মাঝের বাড়তি জায়গা নিয়ে নেবে */
+    max-width: 300px; /* খুব বেশি বড় যাতে না হয় */
+}
+
+/* নতুন এবং উন্নত সার্চ বার ডিজাইন */
+.nav-search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05); /* হালকা স্বচ্ছ ব্যাকগ্রাউন্ড */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 8px 20px;
+    margin: 0 20px;
+    backdrop-filter: blur(10px); /* গ্লাস ইফেক্ট */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* ফোকাস করলে নিয়ন গ্লো ও বর্ডার */
+.nav-search-container:focus-within {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #a855f7;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+}
+
+/* ইনপুট ফিল্ড */
+.nav-search-container input {
+    background: none;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 15px;
+    width: 220px; /* ডিফল্ট সাইজ */
+    margin-left: 10px;
+    padding: 2px 0;
+}
+
+/* সার্চ আইকন */
+.nav-search-container .search-icon {
+    color: #a855f7;
+    font-size: 16px;
+    pointer-events: none; /* ক্লিকের ঝামেলা এড়াতে */
+}
+
+/* রেসপন্সিভনেস: স্ক্রিন ছোট হলে সার্চ বার ছোট হবে */
+@media (max-width: 768px) {
+    .nav-search-container {
+        margin: 10px 0;
+        width: 100%;
+    }
+    .nav-search-container input {
+        width: 100%;
+    }
+}
+
+/* সাজেশন বক্সের ডিজাইন সুন্দর করা */
+.search-suggestions-box {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    width: 100%;
+    background: #1a1a2e; /* গাঢ় ব্লু-ব্ল্যাক থিম */
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 10px 0;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    z-index: 9999;
+    overflow: hidden;
+}
+
+.suggestion-item {
+    padding: 12px 20px;
+    transition: 0.3s;
+}
+
+.suggestion-item:hover {
+    background: #252545;
+    color: #a855f7;
+}
+
+
+
 /* বুকিং বাটন */
 .btn-booking {
     background: linear-gradient(135deg, var(--primary) 0%, #059669 100%);
