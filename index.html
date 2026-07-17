@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলাদেশ ও বিশ্ব ভ্রমণ - ১০০টি টুরিস্ট প্লেস ৩ডি রিং</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons (সুবিধাগুলোর পাশে আইকন দেখানোর জন্য) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <!-- নতুন নেভিগেশন বার (Navbar) -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- লোগো -->
+                <a href="#" class="nav-logo">
+                    <i class="fas fa-globe-asia"></i> ভ্রমণ<span>ডায়েরি</span>
+                </a>
+
+                <!-- মেনু আইটেম সমূহ -->
+                <ul class="nav-menu">
+                    <li><a href="#" class="active">হোম</a></li>
+                    <li><a href="#packagesSection" id="navPackages">প্যাকেজ সমূহ</a></li>
+                    <li><a href="#">জনপ্রিয় স্থান</a></li>
+                    <li><a href="#aboutSection" id="navAbout">আমাদের সম্পর্কে</a></li>
+                </ul>
+
+                <!-- বুকিং বাটন -->
+                <div class="nav-btn-container">
+                    <button class="btn-booking">
+                        <i class="fas fa-calendar-check"></i> বুক করুন
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ব্যাকগ্রাউন্ড গ্লো ইফেক্ট -->
+    <div class="bg-glow"></div>
+
+    <div class="gallery-container">
+        <header>
+            <h1>ভ্রমণ মহাবিশ্ব</h1>
+        </header>
+
+        <!-- ৩ডি সিন -->
+        <div class="scene">
+            <div class="ring" id="tourRing">
+                <!-- জাভাস্ক্রিপ্ট দিয়ে ১০০টি টুরিস্ট স্পট এখানে যুক্ত হবে -->
+            </div>
+        </div>
+
+        <!-- মাঝখানের ডাইনামিক ডিটেইলস কার্ড -->
+        <div class="detail-card" id="detailCard">
+            <div class="card-content">
+                <!-- কার্ডে ডাইনামিকালি ছবি লোড করার জন্য ছবি ট্যাগ -->
+                <img src="" alt="Tourist Place" id="cardImg">
+                <div class="card-info">
+                    <h2 id="cardTitle">স্থান</h2>
+                    <div class="price-tag">
+                        <i class="fas fa-tags"></i> প্যাকেজ মূল্য: <span id="cardPrice">০</span> ৳
+                    </div>
+                    <h3>ফ্যাসিলিটিজ:</h3>
+                    <ul id="cardFacilities">
+                        <!-- ফ্যাসিলিটি লিস্ট এখানে আসবে -->
+                    </ul>
+
+                    <!-- <div class="package-section"> থেকে শুরু হওয়া পুরানো অংশটি নিচেরটি দিয়ে প্রতিস্থাপন করুন -->
+                    <div class="package-section">
+                        <h3>প্যাকেজ বিস্তারিত দেখতে ক্লিক করুন:</h3>
+                        <div class="package-options">
+                            <div class="package-opt" data-target="basic">
+                                <span class="opt-title">বেসিক</span>
+                            </div>
+                            <div class="package-opt" data-target="standard">
+                                <span class="opt-title">স্ট্যান্ডার্ড</span>
+                            </div>
+                            <div class="package-opt" data-target="premium">
+                                <span class="opt-title">প্রিমিয়াম</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- পেকেজ সেকশন শুরু  -->
+    <!-- এই সেকশনটি স্ক্রিপ্ট ট্যাগের ওপরে বসান -->
+    <section class="packages-details-section" id="packagesSection">
+        <div class="section-title">
+            <h2>উপলব্ধ প্যাকেজ সমূহ</h2>
+            <p id="selectedPlaceTitle">নির্বাচিত স্থান: লোড হচ্ছে...</p>
+        </div>
+
+        <div class="packages-grid">
+            <!-- বেসিক প্যাকেজ কার্ড -->
+            <div class="pkg-detail-card" id="card-basic">
+                <div class="pkg-badge">বেসিক</div>
+                <div class="pkg-header">
+                    <span class="pkg-price" id="detailBasicPrice">০</span><span class="currency"> ৳</span>
+                    <p class="pkg-validity">প্রতিজন / ২ দিন ১ রাত</p>
+                </div>
+                <ul class="pkg-features" id="detailBasicFeatures"></ul>
+                <button class="pkg-btn">বুক করুন</button>
+            </div>
+
+            <!-- স্ট্যান্ডার্ড প্যাকেজ কার্ড -->
+            <div class="pkg-detail-card highlighted" id="card-standard">
+                <div class="pkg-badge">স্ট্যান্ডার্ড</div>
+                <div class="pkg-header">
+                    <span class="pkg-price" id="detailStandardPrice">০</span><span class="currency"> ৳</span>
+                    <p class="pkg-validity">প্রতিজন / ৩ দিন ২ রাত</p>
+                </div>
+                <ul class="pkg-features" id="detailStandardFeatures"></ul>
+                <button class="pkg-btn highlighted-btn">বুক করুন</button>
+            </div>
+
+            <!-- প্রিমিয়াম প্যাকেজ কার্ড -->
+            <div class="pkg-detail-card" id="card-premium">
+                <div class="pkg-badge">প্রিমিয়াম</div>
+                <div class="pkg-header">
+                    <span class="pkg-price" id="detailPremiumPrice">০</span><span class="currency"> ৳</span>
+                    <p class="pkg-validity">প্রতিজন / ৪ দিন ৩ রাত</p>
+                </div>
+                <ul class="pkg-features" id="detailPremiumFeatures"></ul>
+                <button class="pkg-btn">বুক করুন</button>
+            </div>
+        </div>
+    </section>
+    <!-- পেকেজ সেকশন শেষ  -->
+
+    <!-- জনপ্রিয় স্থান সমূহ শুরু -->
+    <!-- ================= জনপ্রিয় স্থান সমূহ সেকশন শুরু ================= -->
+    <section class="popular-places-section" id="popularPlacesSection">
+        <div class="section-title">
+            <h2>জনপ্রিয় স্থান সমূহ</h2>
+            <p>ভ্রমণপিপাসুদের পছন্দের তালিকায় থাকা সেরা কিছু দর্শনীয় স্থান</p>
+        </div>
+
+        <div class="places-grid">
+            <!-- কার্ড ১: সাজেক ভ্যালি -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/sajek/400/300" alt="Sajek Valley">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৯</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>সাজেক ভ্যালি</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> রাঙ্গামাটি, বাংলাদেশ</p>
+                    <p class="place-desc">মেঘের দেশ সাজেক ভ্যালি। চারিদিকে সবুজ পাহাড় আর তুলোর মতো সাদা মেঘের ভেলা
+                        আপনার মন কেড়ে নেবে।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৩,৫০০ ৳ থেকে</span>
+                        <button class="place-btn">বিস্তারিত</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- কার্ড ২: কক্সবাজার -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/coxsbazar/400/300" alt="Cox's Bazar">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৮</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>কক্সবাজার সমুদ্র সৈকত</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> কক্সবাজার, বাংলাদেশ</p>
+                    <p class="place-desc">বিশ্বের দীর্ঘতম বালুকাময় প্রাকৃতিক সমুদ্র সৈকত। নীল জলরাশি আর ঢেউয়ের গর্জন
+                        উপভোগ করার সেরা স্থান।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৪,০০০ ৳ থেকে</span>
+                        <button class="place-btn">বিস্তারিত</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- কার্ড ৩: সুন্দরবন -->
+            <div class="place-card">
+                <div class="place-img-container">
+                    <img src="https://picsum.photos/seed/sundarbans/400/300" alt="Sundarbans">
+                    <span class="place-tag"><i class="fas fa-star"></i> ৪.৭</span>
+                </div>
+                <div class="place-card-body">
+                    <h3>সুন্দরবন</h3>
+                    <p class="place-loc"><i class="fas fa-map-marker-alt"></i> খুলনা, বাংলাদেশ</p>
+                    <p class="place-desc">বিশ্বের বৃহত্তম ম্যানগ্রোভ বন এবং রয়েল বেঙ্গল টাইগারের আবাসভূমি। রোমাঞ্চকর
+                        বন্যপ্রাণী ও নদী ভ্রমণের অভিজ্ঞতা।</p>
+                    <div class="place-footer">
+                        <span class="place-price">শুরু ৫,৫০০ ৳ থেকে</span>
+                        <button class="place-btn">বিস্তারিত</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= জনপ্রিয় স্থান সমূহ সেকশন শেষ ================= -->
+    <!-- জনপ্রিয় স্থান সমূহ শেষ -->
+
+ 
+    <!-- আমাদের সম্পর্কে শুরু  -->
+     <!-- ================= আমাদের সম্পর্কে সেকশন শুরু ================= -->
+    <section class="about-us-section" id="aboutSection">
+        <div class="about-container">
+            <div class="about-content">
+                <span class="about-badge">আমাদের গল্প</span>
+                <h2>ভ্রমণ ডায়েরি - আপনার স্বপ্নের সফরসঙ্গী</h2>
+                <p class="about-text">
+                    আমরা বিশ্বাস করি ভ্রমণ কেবল এক জায়গা থেকে অন্য জায়গায় যাওয়া নয়, ভ্রমণ হলো নতুন অভিজ্ঞতা অর্জন এবং আজীবন মনে রাখার মতো স্মৃতি তৈরি করা। "ভ্রমণ ডায়েরি"-র যাত্রা শুরু হয়েছিল প্রতিটি মানুষের কাছে ভ্রমণকে সহজ, নিরাপদ এবং আকর্ষণীয় করে তোলার লক্ষ্য নিয়ে। 
+                </p>
+                <p class="about-text">
+                    বিগত কয়েক বছর ধরে আমরা সফলভাবে হাজারো ভ্রমণপিপাসুকে দেশ ও বিদেশের সেরা স্থানগুলোতে ভ্রমণের অভিজ্ঞতা দিয়ে আসছি। আমাদের অভিজ্ঞ গাইড, প্রিমিয়াম সাপোর্ট এবং সাশ্রয়ী প্যাকেজ আপনার প্রতিটি ট্যুরকে করবে নির্ঝঞ্জাট ও আনন্দময়।
+                </p>
+                
+                <!-- ছোট ছোট অর্জনের পরিসংখ্যান -->
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">১০,০০০+</span>
+                        <span class="stat-label">সন্তুষ্ট ভ্রমণকারী</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">১০০+</span>
+                        <span class="stat-label">টুরিস্ট স্পট</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">৪.৯/৫</span>
+                        <span class="stat-label">গ্রাহক রেটিং</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-features">
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="feature-info">
+                        <h3>সর্বোচ্চ নিরাপত্তা</h3>
+                        <p>আপনার পুরো সফরের নিরাপত্তা নিশ্চিত করতে আমাদের টিম সবসময় নিয়োজিত থাকে।</p>
+                    </div>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fas fa-wallet"></i></div>
+                    <div class="feature-info">
+                        <h3>বাজেট-বান্ধব ডিল</h3>
+                        <p>কোনো লুকানো খরচ ছাড়াই সেরা মানের হোটেল ও যাতায়াত সুবিধা সবচেয়ে সাশ্রয়ী মূল্যে।</p>
+                    </div>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <div class="feature-info">
+                        <h3>২৪/৭ কাস্টমার সাপোর্ট</h3>
+                        <p>ভ্রমণকালীন যেকোনো প্রয়োজনে আমাদের ডেডিকেটেড টিম আপনার সহায়তায় সদা প্রস্তুত।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= আমাদের সম্পর্কে সেকশন শেষ ================= -->
+    <!-- আমাদের সম্পর্কে শেষ  -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
