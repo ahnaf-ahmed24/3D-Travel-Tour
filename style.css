@@ -13,26 +13,17 @@
     --radius: 1600px;   /* ১০০টি ছবির জন্য রিং-এর ব্যাসার্ধ */
 }
 
-/* body {
-    background-color: var(--bg-dark);
-    color: var(--text);
-    font-family: 'Segoe UI', Arial, sans-serif;
-    min-height: 100vh;
-    overflow: hidden;
-    perspective: 1800px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-} */
-
 
 /* বডি স্ক্রোলিং সচল রাখুন কিন্তু ডানে-বামে অতিরিক্ত অংশ লুকান */
-body {
+
+ body {
     overflow-x: hidden;
     overflow-y: auto;
     margin: 0;
     padding: 0;
-    background-color: #05020c; /* আপনার থিমের ব্যাকগ্রাউন্ড কালার */
+    /* গভীর মহাজাগতিক নীল ও পার্পল গ্রাডিয়েন্ট */
+    background: radial-gradient(circle at 50% 50%, #120a2b 0%, #06030f 100%);
+    font-family: 'SolaimanLipi', Arial, sans-serif; /* আপনার ফন্ট */
 }
 
 /* গ্যালারি কন্টেইনারের হাইট লক না রেখে মিনিমাম ১০০vh করে দিন */
@@ -172,15 +163,35 @@ body {
     z-index: 1;
 }
 
+
 .bg-glow {
-    position: absolute;
-    width: 700px;
-    height: 700px;
-    background: radial-gradient(circle, rgba(16, 185, 129, 0.08) 0%, rgba(0,0,0,0) 70%);
+    position: fixed;
     top: 50%;
     left: 50%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(139, 92, 246, 0.15) 50%, transparent 70%);
     transform: translate(-50%, -50%);
-    z-index: -1;
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
+    animation: auroraGlow 15s infinite alternate ease-in-out;
+}
+
+/* নেবুলা মেঘের হালকা নড়াচড়ার অ্যানিমেশন */
+@keyframes auroraGlow {
+    0% {
+        transform: translate(-50%, -50%) scale(1) rotate(0deg);
+        background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(139, 92, 246, 0.15) 50%, transparent 70%);
+    }
+    50% {
+        transform: translate(-45%, -55%) scale(1.2) rotate(180deg);
+        background: radial-gradient(circle, rgba(236, 72, 153, 0.15) 0%, rgba(59, 130, 246, 0.15) 50%, transparent 70%);
+    }
+    100% {
+        transform: translate(-55%, -45%) scale(0.9) rotate(360deg);
+        background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, rgba(139, 92, 246, 0.12) 50%, transparent 70%);
+    }
 }
 
 /* গ্যালারি কন্টেইনার আপডেট */
@@ -221,6 +232,25 @@ h1 {
     justify-content: center;
     align-items: center;
     perspective: 2000px;
+}
+
+/* ৩ডি সিনের ঠিক পেছনে হালকা থ্রিডি গ্রিড ইফেক্ট */
+.scene::before {
+    content: '';
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    top: -50%;
+    left: -50%;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    transform: rotateX(75deg);
+    z-index: -1;
+    pointer-events: none;
+    mask-image: radial-gradient(ellipse at center, black, transparent 70%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black, transparent 70%);
 }
 
 .ring {
@@ -799,6 +829,171 @@ html, body {
 
 /* আমাদের সম্পর্কে শেষ */
 
+
+
+/* ফুটার সেকশন শুরু */
+/* ==================== ফুটার সেকশন স্টাইল ==================== */
+.main-footer {
+    position: relative;
+    z-index: 15;
+    background: #030107; /* বডির চেয়ে আরও গাঢ় ডার্ক ব্যাকগ্রাউন্ড */
+    color: #9ca3af;
+    padding: 80px 24px 0 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr;
+    gap: 50px;
+    padding-bottom: 50px;
+}
+
+.footer-column h3 {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+/* হেডিংয়ের নিচে ছোট নিয়ন বর্ডার */
+.footer-column h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 35px;
+    height: 2px;
+    background: var(--primary);
+}
+
+/* ব্র্যান্ডিং কলাম */
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.footer-logo h2 {
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.logo-icon {
+    color: var(--primary);
+    font-size: 1.5rem;
+}
+
+.footer-about-text {
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+/* সোশ্যাল মিডিয়া আইকন */
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background: var(--primary);
+    color: #05020c;
+    border-color: var(--primary);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+}
+
+/* কুইক লিঙ্কস কলাম */
+.links-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.links-col ul li {
+    margin-bottom: 12px;
+}
+
+.links-col ul li a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.links-col ul li a i {
+    font-size: 0.75rem;
+    transition: transform 0.3s ease;
+}
+
+.links-col ul li a:hover {
+    color: var(--primary);
+}
+
+.links-col ul li a:hover i {
+    transform: translateX(4px);
+}
+
+/* কন্টাক্ট ইনফো কলাম */
+.contact-info-item {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.info-icon {
+    color: var(--primary);
+    font-size: 1.1rem;
+    margin-top: 3px;
+}
+
+.contact-info-item p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* কপিরাইট বটম এরিয়া */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 25px 0;
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+/* ফুটার সেকশন শেষ */
+
 /* মোবাইল রেসপনসিভ মিডিয়া কোয়েরি */
 
 
@@ -898,3 +1093,25 @@ html, body {
     }
 }
 /* আমাদের সম্পর্কে শেষ */
+
+/* ফুটার সেকশন শুরু */
+
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+    .branding-col {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+    .branding-col {
+        grid-column: span 1;
+    }
+}
+/* ফুটার সেকশন শেষ */
